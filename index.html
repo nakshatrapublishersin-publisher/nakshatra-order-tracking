@@ -3,23 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#3e101f">
-<title>Track Your Order | Nakshatra Publishers</title>
+<meta name="theme-color" content="#4a1928">
+<title>Order Tracking | Nakshatra Publishers</title>
 
 <style>
 :root{
-  --maroon:#3e101f;
-  --wine:#70283f;
-  --wine-light:#f5e9ed;
-  --cream:#faf7f2;
-  --paper:#fffefa;
-  --text:#30272a;
-  --muted:#8c8184;
-  --border:#eee5e6;
-  --green:#27834b;
-  --green-soft:#eaf4ed;
-  --gold:#b58a54;
-  --grey:#ded8da;
+  --maroon:#4a1928;
+  --wine:#702b40;
+  --wine-soft:#f5eef0;
+  --paper:#ffffff;
+  --page:#f6f5f3;
+  --text:#292426;
+  --muted:#777075;
+  --border:#e9e5e5;
+  --green:#39764f;
+  --green-soft:#edf4ef;
+  --red:#a33b3b;
+  --red-soft:#fbefef;
+  --line:#e3dddd;
 }
 
 *{
@@ -30,7 +31,7 @@
 
 body{
   font-family:Arial,Helvetica,sans-serif;
-  background:var(--cream);
+  background:var(--page);
   color:var(--text);
   min-height:100vh;
   -webkit-font-smoothing:antialiased;
@@ -44,127 +45,168 @@ button,input{
 
 .site-header{
   background:var(--maroon);
-  color:white;
-  padding:23px 16px 21px;
-  text-align:center;
-  border-bottom:3px solid var(--gold);
+  color:#fff;
+  border-bottom:3px solid #a98762;
 }
 
-.brand-mark{
-  font-family:Georgia,serif;
-  font-size:21px;
-  letter-spacing:2.2px;
-  font-weight:600;
+.header-inner{
+  max-width:1040px;
+  margin:auto;
+  padding:22px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
 }
 
-.brand-subtitle{
-  margin-top:6px;
-  color:#e8d5da;
+.brand{
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+}
+
+.brand-name{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:23px;
+  font-weight:normal;
+  letter-spacing:2px;
+}
+
+.brand-description{
   font-size:10px;
-  letter-spacing:1.5px;
+  color:#e2d5d8;
+  letter-spacing:1.2px;
   text-transform:uppercase;
 }
 
-.header-line{
-  width:35px;
-  height:1px;
-  background:var(--gold);
-  margin:13px auto 0;
+.header-label{
+  font-size:10px;
+  color:#e8dce0;
+  letter-spacing:1px;
+  text-transform:uppercase;
 }
 
-/* PAGE */
+/* MAIN */
 
 main{
   width:100%;
-  max-width:680px;
-  margin:30px auto;
-  padding:0 16px;
+  max-width:860px;
+  margin:32px auto 45px;
+  padding:0 20px;
 }
 
-.card{
+/* GENERAL PANEL */
+
+.panel{
   background:var(--paper);
   border:1px solid var(--border);
-  border-radius:13px;
-  margin-bottom:15px;
-  box-shadow:0 5px 20px rgba(62,16,31,.035);
+  margin-bottom:16px;
 }
 
-/* SEARCH */
-
-.search-card{
-  padding:25px 23px;
-  border-top:3px solid var(--maroon);
+.panel-inner{
+  padding:24px;
 }
 
-.eyebrow{
-  color:var(--gold);
-  font-size:9px;
+.panel-heading{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:19px;
+  font-weight:normal;
+  color:var(--maroon);
+}
+
+.panel-subheading{
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.6;
+  margin-top:7px;
+}
+
+/* PAGE INTRO */
+
+.page-intro{
+  margin-bottom:19px;
+}
+
+.page-eyebrow{
+  color:var(--wine);
+  font-size:10px;
   font-weight:bold;
-  letter-spacing:1.8px;
+  letter-spacing:1.2px;
   text-transform:uppercase;
   margin-bottom:9px;
 }
 
-.search-title{
-  font-family:Georgia,serif;
-  font-size:25px;
-  font-weight:500;
+.page-title{
+  font-family:Georgia,"Times New Roman",serif;
   color:var(--maroon);
-  margin-bottom:7px;
+  font-size:29px;
+  font-weight:normal;
+  line-height:1.25;
 }
 
-.description{
+.page-description{
   color:var(--muted);
   font-size:12px;
   line-height:1.7;
-  margin-bottom:20px;
+  margin-top:9px;
+  max-width:560px;
 }
 
-label{
+/* SEARCH */
+
+.search-panel{
+  border-top:2px solid var(--maroon);
+}
+
+.search-panel .panel-inner{
+  padding:22px 24px;
+}
+
+.form-label{
   display:block;
-  color:#62565a;
+  color:#51494c;
   font-size:10px;
   font-weight:bold;
-  letter-spacing:1px;
+  letter-spacing:.7px;
   margin-bottom:8px;
 }
 
 .input-row{
   display:flex;
-  gap:9px;
+  gap:10px;
 }
 
-input{
-  min-width:0;
+.input-row input{
   flex:1;
-  padding:14px 13px;
-  border:1px solid #e4dadd;
-  border-radius:7px;
+  min-width:0;
+  height:44px;
+  padding:0 13px;
   background:#fff;
+  border:1px solid #dcd5d7;
+  border-radius:3px;
   color:var(--text);
-  font-size:14px;
+  font-size:13px;
   outline:none;
   text-transform:uppercase;
-  transition:border .2s,box-shadow .2s;
 }
 
-input:focus{
+.input-row input:focus{
   border-color:var(--wine);
-  box-shadow:0 0 0 3px rgba(112,40,63,.08);
+  box-shadow:0 0 0 2px rgba(112,43,64,.08);
 }
 
 .primary-button{
-  min-width:125px;
-  padding:13px 15px;
-  border:0;
-  border-radius:7px;
+  height:44px;
+  min-width:132px;
+  padding:0 19px;
   background:var(--maroon);
-  color:white;
+  border:1px solid var(--maroon);
+  border-radius:3px;
+  color:#fff;
   font-size:10px;
   font-weight:bold;
-  letter-spacing:.7px;
+  letter-spacing:.6px;
   cursor:pointer;
-  transition:background .2s;
 }
 
 .primary-button:hover{
@@ -178,18 +220,25 @@ input:focus{
 
 .message{
   display:none;
-  padding:11px 13px;
-  border-radius:7px;
   margin-top:13px;
+  padding:11px 13px;
   font-size:12px;
   line-height:1.5;
+  border:1px solid transparent;
 }
 
-.error{
+.message.error{
   display:block;
-  background:#fff0f0;
-  color:#a32626;
-  border:1px solid #f4dada;
+  background:var(--red-soft);
+  border-color:#efdada;
+  color:var(--red);
+}
+
+.message.info{
+  display:block;
+  background:#f1f2f4;
+  border-color:#e0e2e5;
+  color:#555;
 }
 
 /* RESULTS */
@@ -198,76 +247,63 @@ input:focus{
   display:none;
 }
 
-/* SECTION HEADINGS */
+/* SECTION TITLE */
 
-.section-heading-row{
+.section-header{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:10px;
-  margin-bottom:20px;
+  gap:15px;
+  margin-bottom:19px;
 }
 
-.section-heading{
+.section-title{
+  font-family:Georgia,"Times New Roman",serif;
   color:var(--maroon);
-  font-family:Georgia,serif;
-  font-size:18px;
-  font-weight:500;
+  font-size:19px;
+  font-weight:normal;
 }
 
-.section-kicker{
+.section-caption{
   color:var(--muted);
-  font-size:9px;
-  letter-spacing:1px;
-  text-transform:uppercase;
+  font-size:10px;
+  letter-spacing:.5px;
 }
 
-/* SIX-STEP PROGRESS */
+/* PROGRESS */
 
-.progress-card{
-  padding:21px 17px 18px;
-  overflow:hidden;
+.progress-panel .panel-inner{
+  padding:24px;
 }
 
-.progress-heading{
+.progress-header{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:10px;
-  margin-bottom:25px;
+  gap:12px;
+  margin-bottom:26px;
 }
 
-.progress-heading h3{
-  color:var(--maroon);
-  font-family:Georgia,serif;
-  font-size:18px;
-  font-weight:500;
-}
-
-.progress-caption{
-  background:var(--wine-light);
-  color:var(--wine);
-  border-radius:20px;
+.progress-status{
   padding:6px 10px;
-  font-size:9px;
+  background:var(--wine-soft);
+  color:var(--wine);
+  font-size:10px;
   font-weight:bold;
-  white-space:nowrap;
+  border-radius:2px;
 }
 
 .progress-scroll{
   width:100%;
   overflow-x:auto;
-  overflow-y:hidden;
+  padding:0 0 8px;
   scrollbar-width:thin;
-  scrollbar-color:#d9c6cc transparent;
-  padding:3px 0 10px;
 }
 
 .progress-track{
   display:grid;
-  align-items:start;
-  min-width:520px;
-  padding:0 5px;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  min-width:540px;
 }
 
 .progress-step{
@@ -276,77 +312,49 @@ input:focus{
   flex-direction:column;
   align-items:center;
   text-align:center;
-  min-width:0;
 }
-
-/* CONNECTING LINE */
 
 .progress-step:not(:last-child)::after{
   content:"";
   position:absolute;
-  z-index:0;
-  top:10px;
+  height:2px;
+  background:var(--line);
+  top:9px;
   left:50%;
   width:100%;
-  height:2px;
-  background:#e5dfe1;
-  transition:background .4s ease;
+  z-index:0;
 }
 
 .progress-step.line-completed::after{
   background:var(--green);
 }
 
-/* MILESTONE CIRCLES */
-
 .progress-dot{
   position:relative;
-  z-index:2;
-  width:22px;
-  height:22px;
+  z-index:1;
+  width:20px;
+  height:20px;
   border-radius:50%;
-  background:#f1edef;
-  border:2px solid #dcd5d8;
-  flex-shrink:0;
+  background:#fff;
+  border:2px solid #d8d2d4;
 }
 
 .progress-dot.completed{
   background:var(--green);
-  border:2px solid var(--green);
+  border-color:var(--green);
 }
 
 .progress-dot.current{
   background:var(--maroon);
-  border:2px solid var(--maroon);
-  animation:currentPulse 2s ease-out infinite;
-}
-
-.progress-dot.upcoming{
-  background:#f3f0f1;
-  border:2px solid #ded8da;
-  opacity:.7;
-}
-
-@keyframes currentPulse{
-  0%{
-    box-shadow:0 0 0 3px rgba(112,40,63,.13);
-  }
-  65%{
-    box-shadow:0 0 0 8px rgba(112,40,63,0);
-  }
-  100%{
-    box-shadow:0 0 0 3px rgba(112,40,63,0);
-  }
+  border-color:var(--maroon);
 }
 
 .progress-label{
-  margin-top:12px;
-  max-width:78px;
-  font-size:9px;
+  margin-top:11px;
+  max-width:85px;
+  font-size:10px;
   line-height:1.4;
-  color:#a69da0;
-  font-weight:500;
-  overflow-wrap:anywhere;
+  color:#999195;
 }
 
 .progress-label.completed{
@@ -359,102 +367,78 @@ input:focus{
   font-weight:bold;
 }
 
-.progress-label.upcoming{
-  opacity:.65;
-}
-
 .progress-cancelled{
-  background:#fff0f0;
-  border:1px solid #f3caca;
-  color:#a32626;
   padding:13px;
-  border-radius:8px;
+  background:var(--red-soft);
+  border:1px solid #efdada;
+  color:var(--red);
   font-size:12px;
-  font-weight:bold;
-  text-align:center;
 }
 
-/* SHIPMENT BUTTON */
+/* SHIPMENT */
 
 .shipment-button{
   display:none;
-  width:100%;
-  margin-top:17px;
-  padding:14px;
-  background:#267747;
-  color:white;
+  margin-top:21px;
+  padding:12px 16px;
+  background:var(--green);
+  color:#fff;
   text-align:center;
-  border-radius:7px;
   text-decoration:none;
-  font-size:11px;
+  font-size:10px;
   font-weight:bold;
-  letter-spacing:.7px;
-  transition:background .2s;
+  letter-spacing:.5px;
+  border-radius:3px;
 }
 
 .shipment-button:hover{
-  background:#1e6039;
+  background:#2e6441;
 }
 
 /* ORDER SUMMARY */
 
-.summary-card{
-  padding:21px;
-}
-
 .summary-top{
   display:flex;
-  align-items:center;
+  align-items:flex-start;
   justify-content:space-between;
-  gap:12px;
-  padding-bottom:16px;
+  gap:15px;
+  padding-bottom:17px;
   border-bottom:1px solid var(--border);
-  margin-bottom:18px;
-}
-
-.summary-top h3{
-  color:var(--maroon);
-  font-family:Georgia,serif;
-  font-size:18px;
-  font-weight:500;
+  margin-bottom:19px;
 }
 
 .order-id{
-  color:var(--wine);
-  font-size:10px;
-  font-weight:bold;
   margin-top:6px;
-  letter-spacing:.5px;
+  color:var(--wine);
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:.4px;
   overflow-wrap:anywhere;
 }
 
 .status-badge{
-  background:var(--wine-light);
+  display:inline-block;
+  padding:7px 10px;
+  border:1px solid #e6d9de;
+  background:var(--wine-soft);
   color:var(--maroon);
-  border:1px solid #ead7de;
-  border-radius:20px;
-  padding:7px 11px;
-  font-size:9px;
+  font-size:10px;
   font-weight:bold;
-  white-space:nowrap;
+  border-radius:2px;
   text-align:center;
 }
 
 .summary-grid{
   display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:20px 15px;
-}
-
-.summary-item{
-  min-width:0;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:21px 24px;
 }
 
 .summary-label{
   color:var(--muted);
   font-size:9px;
+  letter-spacing:.7px;
   text-transform:uppercase;
-  letter-spacing:1px;
   margin-bottom:7px;
 }
 
@@ -468,57 +452,59 @@ input:focus{
 
 .total-row{
   display:flex;
-  justify-content:space-between;
   align-items:center;
+  justify-content:space-between;
+  padding-top:17px;
   margin-top:20px;
-  padding-top:16px;
   border-top:1px solid var(--border);
+}
+
+.total-label{
   font-size:12px;
   font-weight:bold;
 }
 
-.total-row strong{
+.total-amount{
   color:var(--maroon);
-  font-family:Georgia,serif;
-  font-size:19px;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:21px;
 }
 
-/* ORDERED BOOKS */
+/* BOOKS */
 
-.books-card{
+.books-panel{
   overflow:hidden;
 }
 
-.books-card summary{
+.books-panel summary{
   list-style:none;
-  padding:18px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:17px 24px;
+  cursor:pointer;
   color:var(--maroon);
   font-size:12px;
   font-weight:bold;
-  cursor:pointer;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  min-height:55px;
 }
 
-.books-card summary::-webkit-details-marker{
+.books-panel summary::-webkit-details-marker{
   display:none;
 }
 
-.books-card summary::after{
+.books-panel summary::after{
   content:"+";
-  color:var(--gold);
-  font-size:20px;
-  font-weight:400;
+  color:var(--wine);
+  font-size:18px;
+  font-weight:normal;
 }
 
-.books-card[open] summary::after{
+.books-panel[open] summary::after{
   content:"−";
 }
 
 .book-list{
-  padding:0 20px 13px;
+  padding:0 24px 12px;
 }
 
 .book-item{
@@ -534,24 +520,20 @@ input:focus{
 }
 
 .book-meta{
-  font-size:10px;
   color:var(--muted);
-  margin-top:5px;
+  font-size:10px;
   line-height:1.6;
+  margin-top:5px;
 }
 
-/* ORDER ACTIVITY */
-
-.history-card{
-  padding:21px;
-}
+/* HISTORY */
 
 .history-intro{
   color:var(--muted);
   font-size:11px;
   line-height:1.6;
-  margin-top:-11px;
-  margin-bottom:20px;
+  margin-top:-10px;
+  margin-bottom:21px;
 }
 
 .timeline{
@@ -560,9 +542,9 @@ input:focus{
 
 .timeline-item{
   position:relative;
-  padding:0 0 21px 25px;
-  border-left:1px solid #e7dce0;
   margin-left:5px;
+  padding:0 0 22px 24px;
+  border-left:1px solid var(--line);
 }
 
 .timeline-item:last-child{
@@ -572,14 +554,14 @@ input:focus{
 
 .timeline-dot{
   position:absolute;
-  left:-5px;
   top:2px;
+  left:-5px;
   width:9px;
   height:9px;
   border-radius:50%;
   background:var(--wine);
-  border:2px solid var(--paper);
-  box-shadow:0 0 0 1px var(--wine);
+  border:1px solid #fff;
+  outline:1px solid var(--wine);
 }
 
 .timeline-status{
@@ -587,67 +569,78 @@ input:focus{
   font-size:12px;
   font-weight:bold;
   line-height:1.5;
-  text-transform:capitalize;
 }
 
 .timeline-date{
-  color:#9b9094;
+  color:var(--muted);
   font-size:10px;
   margin-top:5px;
 }
 
 .timeline-remark{
-  color:#756b6e;
+  color:#686166;
   font-size:11px;
-  margin-top:7px;
   line-height:1.6;
+  margin-top:7px;
   overflow-wrap:anywhere;
 }
 
 .empty-history{
   color:var(--muted);
   font-size:11px;
-  padding:5px 0;
 }
 
 /* FOOTER */
 
 .site-footer{
+  border-top:1px solid var(--border);
+  background:#fff;
   text-align:center;
-  padding:22px 12px 26px;
-  color:#9a8e92;
+  padding:22px 15px;
+  color:var(--muted);
   font-size:10px;
-  line-height:1.7;
+  line-height:1.8;
 }
 
 .footer-brand{
   color:var(--maroon);
-  font-weight:bold;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:13px;
   letter-spacing:1px;
+  margin-bottom:4px;
 }
 
 /* RESPONSIVE */
 
-@media(max-width:480px){
+@media(max-width:600px){
+
+  .header-inner{
+    padding:18px 16px;
+  }
+
+  .brand-name{
+    font-size:20px;
+  }
+
+  .header-label{
+    display:none;
+  }
+
   main{
-    margin:18px auto;
-    padding:0 11px;
+    margin:23px auto 32px;
+    padding:0 12px;
   }
 
-  .site-header{
-    padding:20px 12px 18px;
+  .page-title{
+    font-size:26px;
   }
 
-  .brand-mark{
-    font-size:19px;
+  .panel-inner{
+    padding:19px;
   }
 
-  .search-card{
-    padding:21px 17px;
-  }
-
-  .search-title{
-    font-size:23px;
+  .search-panel .panel-inner{
+    padding:19px;
   }
 
   .input-row{
@@ -656,24 +649,31 @@ input:focus{
 
   .primary-button{
     width:100%;
-    min-height:45px;
   }
 
-  .progress-card{
-    padding:19px 13px 16px;
+  .progress-panel .panel-inner{
+    padding:20px 15px;
   }
 
   .progress-track{
-    min-width:500px;
-  }
-
-  .summary-card,
-  .history-card{
-    padding:18px;
+    min-width:520px;
   }
 
   .summary-grid{
-    gap:17px 10px;
+    gap:18px 12px;
+  }
+
+  .summary-card .panel-inner,
+  .history-card .panel-inner{
+    padding:19px;
+  }
+
+  .books-panel summary{
+    padding:17px 19px;
+  }
+
+  .book-list{
+    padding:0 19px 12px;
   }
 }
 
@@ -681,10 +681,9 @@ input:focus{
   *,
   *::before,
   *::after{
-    animation-duration:.01ms!important;
-    animation-iteration-count:1!important;
     scroll-behavior:auto!important;
     transition:none!important;
+    animation:none!important;
   }
 }
 </style>
@@ -693,135 +692,183 @@ input:focus{
 <body>
 
 <header class="site-header">
-  <div class="brand-mark">NAKSHATRA</div>
-  <div class="brand-subtitle">Publishers & Literary House</div>
-  <div class="header-line"></div>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-name">NAKSHATRA</div>
+      <div class="brand-description">Publishers &amp; Literary House</div>
+    </div>
+    <div class="header-label">Customer Service</div>
+  </div>
 </header>
 
 <main>
 
-<section class="card search-card">
-  <div class="eyebrow">Customer Service · Order Tracking</div>
-  <h2 class="search-title">Track Your Order</h2>
-  <p class="description">
-    Follow the journey of your book, from order confirmation to final delivery.
-    Enter your Order ID below to view the latest updates.
-  </p>
-
-  <form id="trackingForm">
-    <label for="orderId">YOUR ORDER ID</label>
-
-    <div class="input-row">
-      <input
-        type="text"
-        id="orderId"
-        placeholder="NKORD20260001"
-        autocomplete="off"
-        required
-      >
-      <button type="submit" class="primary-button" id="trackButton">
-        TRACK ORDER →
-      </button>
-    </div>
-  </form>
-
-  <div id="message" class="message" role="alert" aria-live="polite"></div>
-</section>
-
-<section id="results">
-
-  <!-- ORDER PROGRESS -->
-
-  <section class="card progress-card">
-    <div class="progress-heading">
-      <h3>Order Progress</h3>
-      <span class="progress-caption" id="progressCaption">Live status</span>
-    </div>
-
-    <div id="progressCancelled" class="progress-cancelled" hidden>
-      This order has been cancelled.
-    </div>
-
-    <div id="progressScroll" class="progress-scroll">
-      <div id="progressTrack" class="progress-track"></div>
-    </div>
-
-    <a
-      id="shipmentButton"
-      class="shipment-button"
-      href="#"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      ↗ &nbsp; TRACK SHIPMENT
-    </a>
-  </section>
-
-  <!-- ORDER SUMMARY -->
-
-  <section class="card summary-card">
-    <div class="summary-top">
-      <div>
-        <h3>Order Summary</h3>
-        <div class="order-id" id="resultOrderId"></div>
-      </div>
-      <span class="status-badge" id="orderStatus">—</span>
-    </div>
-
-    <div class="summary-grid">
-      <div class="summary-item">
-        <div class="summary-label">Customer</div>
-        <div class="summary-value" id="customerName">—</div>
-      </div>
-
-      <div class="summary-item">
-        <div class="summary-label">Order Date</div>
-        <div class="summary-value" id="orderDate">—</div>
-      </div>
-
-      <div class="summary-item">
-        <div class="summary-label">Payment</div>
-        <div class="summary-value" id="paymentStatus">—</div>
-      </div>
-
-      <div class="summary-item">
-        <div class="summary-label">Books</div>
-        <div class="summary-value" id="bookCount">—</div>
-      </div>
-    </div>
-
-    <div class="total-row">
-      <span>Total Amount</span>
-      <strong id="totalAmount">—</strong>
-    </div>
-  </section>
-
-  <!-- ORDERED BOOKS -->
-
-  <details class="card books-card">
-    <summary>
-      Ordered Books
-      <span id="bookSummaryCount"></span>
-    </summary>
-    <div id="bookList" class="book-list"></div>
-  </details>
-
-  <!-- ORDER ACTIVITY -->
-
-  <section class="card history-card">
-    <div class="section-heading-row">
-      <h3 class="section-heading">Order Activity</h3>
-      <span class="section-kicker">Status history</span>
-    </div>
-
-    <p class="history-intro">
-      Follow the individual updates and progress recorded for your order.
+  <section class="page-intro">
+    <div class="page-eyebrow">Customer Order Services</div>
+    <h1 class="page-title">Order Tracking</h1>
+    <p class="page-description">
+      View the current status of your order and follow its progress
+      through processing, dispatch and delivery.
     </p>
-
-    <div id="timeline" class="timeline"></div>
   </section>
 
-</section>
+  <!-- ORDER SEARCH -->
+
+  <section class="panel search-panel">
+    <div class="panel-inner">
+
+      <form id="trackingForm">
+        <label class="form-label" for="orderId">
+          ORDER IDENTIFICATION NUMBER
+        </label>
+
+        <div class="input-row">
+          <input
+            type="text"
+            id="orderId"
+            placeholder="Enter your Order ID"
+            autocomplete="off"
+            required
+          >
+
+          <button
+            type="submit"
+            class="primary-button"
+            id="trackButton"
+          >
+            TRACK ORDER
+          </button>
+        </div>
+      </form>
+
+      <div
+        id="message"
+        class="message"
+        role="alert"
+        aria-live="polite"
+      ></div>
+
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+
+  <section id="results">
+
+    <!-- ORDER PROGRESS -->
+
+    <section class="panel progress-panel">
+      <div class="panel-inner">
+
+        <div class="progress-header">
+          <h2 class="panel-heading">Order Progress</h2>
+          <span class="progress-status" id="progressCaption">
+            Current status
+          </span>
+        </div>
+
+        <div
+          id="progressCancelled"
+          class="progress-cancelled"
+          hidden
+        >
+          This order has been cancelled.
+        </div>
+
+        <div id="progressScroll" class="progress-scroll">
+          <div id="progressTrack" class="progress-track"></div>
+        </div>
+
+        <a
+          id="shipmentButton"
+          class="shipment-button"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          TRACK SHIPMENT
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ORDER SUMMARY -->
+
+    <section class="panel summary-card">
+      <div class="panel-inner">
+
+        <div class="summary-top">
+          <div>
+            <h2 class="panel-heading">Order Summary</h2>
+            <div class="order-id" id="resultOrderId"></div>
+          </div>
+
+          <span class="status-badge" id="orderStatus">—</span>
+        </div>
+
+        <div class="summary-grid">
+
+          <div>
+            <div class="summary-label">Customer</div>
+            <div class="summary-value" id="customerName">—</div>
+          </div>
+
+          <div>
+            <div class="summary-label">Order Date</div>
+            <div class="summary-value" id="orderDate">—</div>
+          </div>
+
+          <div>
+            <div class="summary-label">Payment Status</div>
+            <div class="summary-value" id="paymentStatus">—</div>
+          </div>
+
+          <div>
+            <div class="summary-label">Total Items</div>
+            <div class="summary-value" id="bookCount">—</div>
+          </div>
+
+        </div>
+
+        <div class="total-row">
+          <span class="total-label">Total Amount</span>
+          <strong class="total-amount" id="totalAmount">—</strong>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ORDERED BOOKS -->
+
+    <details class="panel books-panel">
+      <summary>
+        <span>Ordered Books</span>
+        <span id="bookSummaryCount"></span>
+      </summary>
+
+      <div id="bookList" class="book-list"></div>
+    </details>
+
+    <!-- ORDER HISTORY -->
+
+    <section class="panel history-card">
+      <div class="panel-inner">
+
+        <div class="section-header">
+          <h2 class="section-title">Order Activity</h2>
+          <span class="section-caption">STATUS HISTORY</span>
+        </div>
+
+        <p class="history-intro">
+          A record of the status updates associated with this order.
+        </p>
+
+        <div id="timeline" class="timeline"></div>
+
+      </div>
+    </section>
+
+  </section>
 
 </main>
 
@@ -832,7 +879,9 @@ input:focus{
 
 <script>
 
-/* ELEMENTS AND URL */
+/* =========================================================
+   CONFIGURATION
+========================================================= */
 
 const params = new URLSearchParams(window.location.search);
 
@@ -843,11 +892,32 @@ const trackButton = document.getElementById('trackButton');
 
 const urlOrderId = params.get('order_id');
 
+/*
+  Token can be supplied through:
+  1. ?tracking_token=TOKEN
+  2. #token=TOKEN
+
+  The fragment option keeps the token out of the HTTP
+  request URL and ordinary server access logs.
+*/
+
+let trackingToken = params.get('tracking_token') || '';
+
+if(!trackingToken && window.location.hash){
+  const fragment = new URLSearchParams(
+    window.location.hash.substring(1)
+  );
+
+  trackingToken = fragment.get('token') || '';
+}
+
 if(urlOrderId){
   orderInput.value = urlOrderId;
 }
 
-/* FIXED SIX-STAGE TIMELINE */
+/* =========================================================
+   ORDER MILESTONES
+========================================================= */
 
 const ORDER_STEPS = [
   {key:'ORDER_RECEIVED',label:'Order Received'},
@@ -857,13 +927,6 @@ const ORDER_STEPS = [
   {key:'DISPATCHED',label:'Dispatched'},
   {key:'DELIVERED',label:'Delivered'}
 ];
-
-/*
-  Every intermediate status maps to one of the
-  six fixed milestones.
-
-  Intermediate statuses never create new steps.
-*/
 
 const STATUS_TO_STEP = {
 
@@ -882,19 +945,25 @@ const STATUS_TO_STEP = {
   DISPATCHED:4,
 
   DELIVERED:5
+
 };
 
-/* FORMATTING HELPERS */
+/* =========================================================
+   GENERAL HELPERS
+========================================================= */
 
 function safeText(value){
+
   return value===null ||
          value===undefined ||
          value===''
     ? '—'
     : String(value);
+
 }
 
 function formatDate(value){
+
   if(!value) return '—';
 
   const date = new Date(value);
@@ -910,9 +979,11 @@ function formatDate(value){
     hour:'2-digit',
     minute:'2-digit'
   });
+
 }
 
 function formatMoney(value){
+
   if(value===null ||
      value===undefined ||
      value===''){
@@ -929,9 +1000,11 @@ function formatMoney(value){
     style:'currency',
     currency:'INR'
   });
+
 }
 
 function addTextElement(parent,className,value){
+
   const element = document.createElement('div');
 
   if(className){
@@ -943,23 +1016,28 @@ function addTextElement(parent,className,value){
   parent.appendChild(element);
 
   return element;
+
 }
 
 function showMessage(text,type){
+
   messageBox.textContent = text;
   messageBox.className = 'message '+type;
+
 }
 
-/* STATUS NORMALISATION */
+/* =========================================================
+   STATUS HELPERS
+========================================================= */
 
 function normaliseStatus(status){
+
   return String(status||'')
     .trim()
     .toUpperCase()
     .replace(/[\s-]+/g,'_');
-}
 
-/* FIXED TIMELINE INDEX */
+}
 
 function getCurrentStepIndex(status){
 
@@ -977,20 +1055,23 @@ function getCurrentStepIndex(status){
   }
 
   return 0;
+
 }
 
-/* SIX-STAGE PROGRESS RENDERER */
+/* =========================================================
+   PROGRESS RENDERER
+========================================================= */
 
-function renderProgress(data,order){
+function renderProgress(order){
 
   const track = document.getElementById('progressTrack');
   const scroll = document.getElementById('progressScroll');
   const cancelled = document.getElementById('progressCancelled');
   const caption = document.getElementById('progressCaption');
 
-  const status = normaliseStatus(order.order_status);
-
   track.replaceChildren();
+
+  const status = normaliseStatus(order.order_status);
 
   const isCancelled = status==='CANCELLED';
 
@@ -998,23 +1079,21 @@ function renderProgress(data,order){
   scroll.style.display = isCancelled ? 'none' : 'block';
 
   if(isCancelled){
+
     caption.textContent = 'Cancelled';
     return;
+
   }
 
   const currentIndex = getCurrentStepIndex(status);
 
   caption.textContent =
-    ORDER_STEPS[currentIndex].label+' in progress';
-
-  track.style.gridTemplateColumns =
-    'repeat(6,minmax(0,1fr))';
+    ORDER_STEPS[currentIndex].label;
 
   ORDER_STEPS.forEach(function(step,index){
 
     const isCompleted = index < currentIndex;
     const isCurrent = index === currentIndex;
-    const isUpcoming = index > currentIndex;
 
     const stepElement = document.createElement('div');
 
@@ -1028,25 +1107,11 @@ function renderProgress(data,order){
 
     dot.className = 'progress-dot';
 
-    /*
-      Completed: solid green circle.
-      Current: solid maroon pulsing circle.
-      Upcoming: faded grey outlined circle.
-
-      No ticks, numbers or icons.
-    */
-
     if(isCompleted){
       dot.classList.add('completed');
-      dot.setAttribute('aria-label','Completed');
     }
     else if(isCurrent){
       dot.classList.add('current');
-      dot.setAttribute('aria-label','Current stage');
-    }
-    else{
-      dot.classList.add('upcoming');
-      dot.setAttribute('aria-label','Upcoming');
     }
 
     const label = document.createElement('div');
@@ -1060,9 +1125,6 @@ function renderProgress(data,order){
     else if(isCurrent){
       label.classList.add('current');
     }
-    else if(isUpcoming){
-      label.classList.add('upcoming');
-    }
 
     stepElement.appendChild(dot);
     stepElement.appendChild(label);
@@ -1071,13 +1133,10 @@ function renderProgress(data,order){
 
   });
 
-  /*
-    Keep the active stage visible on smaller screens.
-  */
-
   requestAnimationFrame(function(){
 
-    const currentDot = track.querySelector('.progress-dot.current');
+    const currentDot =
+      track.querySelector('.progress-dot.current');
 
     if(currentDot){
 
@@ -1087,12 +1146,16 @@ function renderProgress(data,order){
         currentDot.offsetWidth/2;
 
       scroll.scrollLeft = Math.max(0,targetLeft);
+
     }
 
   });
+
 }
 
-/* SHIPMENT BUTTON */
+/* =========================================================
+   SHIPMENT TRACKING
+========================================================= */
 
 function renderShipmentButton(order){
 
@@ -1102,7 +1165,10 @@ function renderShipmentButton(order){
   button.removeAttribute('href');
 
   const status = normaliseStatus(order.order_status);
-  const trackingUrl = String(order.tracking_url||'').trim();
+
+  const trackingUrl = String(
+    order.tracking_url||''
+  ).trim();
 
   if(status!=='DISPATCHED' && status!=='DELIVERED'){
     return;
@@ -1120,11 +1186,16 @@ function renderShipmentButton(order){
     button.style.display = 'block';
 
   }catch(error){
+
     return;
+
   }
+
 }
 
-/* ORDER SUMMARY */
+/* =========================================================
+   ORDER SUMMARY
+========================================================= */
 
 function renderSummary(order,items){
 
@@ -1147,17 +1218,22 @@ function renderSummary(order,items){
     formatMoney(order.total_amount);
 
   const totalQuantity = items.reduce(function(total,item){
+
     return total+(Number(item.quantity)||0);
+
   },0);
 
   document.getElementById('bookCount').textContent =
     totalQuantity+' item(s)';
 
   document.getElementById('bookSummaryCount').textContent =
-    '('+items.length+')';
+    items.length+' item(s)';
+
 }
 
-/* ORDERED BOOKS */
+/* =========================================================
+   BOOK DETAILS
+========================================================= */
 
 function renderBooks(items){
 
@@ -1181,7 +1257,7 @@ function renderBooks(items){
       book,
       'book-meta',
       'Author: '+safeText(item.author)+
-      ' | Qty: '+safeText(item.quantity)+
+      ' | Quantity: '+safeText(item.quantity)+
       ' | Amount: '+formatMoney(item.line_total)
     );
 
@@ -1198,20 +1274,18 @@ function renderBooks(items){
     );
 
   }
+
 }
 
-/* ORDER ACTIVITY */
+/* =========================================================
+   ORDER HISTORY
+========================================================= */
 
 function renderHistory(history){
 
   const timeline = document.getElementById('timeline');
 
   timeline.replaceChildren();
-
-  /*
-    Preserve the order returned by the API.
-    No client-side status reconstruction is performed.
-  */
 
   history.forEach(function(event){
 
@@ -1260,9 +1334,12 @@ function renderHistory(history){
     );
 
   }
+
 }
 
-/* RENDER COMPLETE ORDER */
+/* =========================================================
+   COMPLETE ORDER RENDERING
+========================================================= */
 
 function renderOrder(response){
 
@@ -1274,7 +1351,7 @@ function renderOrder(response){
 
   const history = data.history||order.history||[];
 
-  renderProgress(data,order);
+  renderProgress(order);
 
   renderShipmentButton(order);
 
@@ -1285,30 +1362,56 @@ function renderOrder(response){
   renderHistory(history);
 
   results.style.display = 'block';
+
 }
 
-/* ORDER TRACKING API */
+/* =========================================================
+   TRACKING API
+========================================================= */
 
 async function trackOrder(orderId){
 
   trackButton.disabled = true;
-  trackButton.textContent = 'CHECKING...';
+  trackButton.textContent = 'PLEASE WAIT';
 
   results.style.display = 'none';
 
   messageBox.className = 'message';
 
+  if(!trackingToken){
+
+    showMessage(
+      'Please use the secure order-tracking link sent to your registered email address.',
+      'error'
+    );
+
+    trackButton.disabled = false;
+    trackButton.textContent = 'TRACK ORDER';
+
+    return;
+
+  }
+
   try{
 
     const response = await fetch('/api/track',{
+
       method:'POST',
+
       headers:{
         'Content-Type':'application/json'
       },
+
       body:JSON.stringify({
+
         action:'track',
-        order_id:orderId
+
+        order_id:orderId,
+
+        tracking_token:trackingToken
+
       })
+
     });
 
     const result = await response.json();
@@ -1336,12 +1439,15 @@ async function trackOrder(orderId){
   }finally{
 
     trackButton.disabled = false;
-    trackButton.textContent = 'TRACK ORDER →';
+    trackButton.textContent = 'TRACK ORDER';
 
   }
+
 }
 
-/* FORM SUBMISSION */
+/* =========================================================
+   FORM SUBMISSION
+========================================================= */
 
 document.getElementById('trackingForm')
   .addEventListener('submit',function(event){
@@ -1358,16 +1464,28 @@ document.getElementById('trackingForm')
       );
 
       return;
+
     }
 
     trackOrder(orderId);
 
   });
 
-/* AUTOMATIC EMAIL LINK TRACKING */
+/* =========================================================
+   AUTOMATIC EMAIL TRACKING
+========================================================= */
 
-if(urlOrderId){
+if(urlOrderId && trackingToken){
+
   trackOrder(urlOrderId);
+
+}else if(urlOrderId){
+
+  showMessage(
+    'This tracking link is incomplete. Please open the original tracking link from your email.',
+    'error'
+  );
+
 }
 
 </script>
